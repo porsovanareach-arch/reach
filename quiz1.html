@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promo Banner</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #1e1e1e;
+    }
+
+    /* Banner Container */
+    .banner {
+      display: flex;
+      width: 900px;
+      height: 500px;
+      background-color: #e2eff2;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Left Content Section */
+    .banner-left {
+      flex: 1;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .subtitle-top {
+      font-size: 26px;
+      letter-spacing: 5px;
+      color: #3f4e56;
+      font-weight: 300;
+      margin-bottom: 5px;
+    }
+
+    /* Yellow Circle Accent behind 70% */
+    .discount-container {
+      position: relative;
+      display: inline-block;
+      margin: 5px 0;
+    }
+
+    .yellow-circle {
+      position: absolute;
+      width: 190px;
+      height: 190px;
+      background-color: #deb226;
+      border-radius: 50%;
+      top: -20px;
+      left: -55px;
+      z-index: -1;
+    }
+
+    .discount-text {
+      font-size: 110px;
+      font-weight: 900;
+      color: #1a1a1a;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .subtitle-bottom {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+    }
+
+    .credit-text {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      color: #4a5a63;
+      margin-bottom: 25px;
+      font-weight: 700;
+    }
+
+    .credit-text a {
+      color: inherit;
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background-color: #cda228;
+      color: #1a1a1a;
+      padding: 14px 32px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      border: none;
+      cursor: pointer;
+      width: fit-content;
+      text-transform: uppercase;
+      transition: background-color 0.2s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #b8901f;
+    }
+
+    /* Right Section for Image */
+    .banner-right {
+      flex: 1.1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding-right: 20px;
+    }
+
+    .banner-right img {
+      max-width: 110%;
+      height: auto;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner">
+    <!-- Left Text Content -->
+    <div class="banner-left">
+      <div class="subtitle-top">LAST CHANCE</div>
+      
+      <div class="discount-container">
+        <div class="yellow-circle"></div>
+        <div class="discount-text">70%</div>
+      </div>
+
+      <div class="subtitle-bottom">OFF ALL</div>
+      <div class="credit-text">IMAGE FROM <a href="https://www.freepik.com" target="_blank">FREEPIK</a></div>
+      <button class="cta-button">START NOW</button>
+    </div>
+
+    <!-- Right Image Section -->
+    <div class="banner-right">
+      <!-- Replace the src URL with your image file path or URL -->
+      <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=800&q=80" alt="Lamborghini Aventador SVJ">
+    </div>
+  </div>
+
+</body>
+</html>
